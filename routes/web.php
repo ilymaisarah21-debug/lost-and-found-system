@@ -1,11 +1,11 @@
+
 <?php
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ItemReportController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+// Redirect homepage to Item Reports
+Route::redirect('/', '/item-reports');
 
 // Item Reports CRUD Routes
 Route::get('/item-reports', [ItemReportController::class, 'index'])
@@ -28,4 +28,3 @@ Route::put('/item-reports/{id}', [ItemReportController::class, 'update'])
 
 Route::delete('/item-reports/{id}', [ItemReportController::class, 'destroy'])
     ->name('item-reports.destroy');
-
