@@ -3,6 +3,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ItemReportController;
+use App\Http\Controllers\UserController;
 
 // Redirect homepage to Item Reports
 Route::redirect('/', '/item-reports');
@@ -28,3 +29,5 @@ Route::put('/item-reports/{id}', [ItemReportController::class, 'update'])
 
 Route::delete('/item-reports/{id}', [ItemReportController::class, 'destroy'])
     ->name('item-reports.destroy');
+
+Route::resource('users', UserController::class)->except(['show']);
