@@ -7,6 +7,13 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Claim extends Model
 {
+    protected $fillable = [
+        'user_id',
+        'item_report_id',
+        'claim_description',
+        'status',
+    ];
+
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
@@ -17,4 +24,3 @@ class Claim extends Model
         return $this->belongsTo(ItemReport::class);
     }
 }
-
