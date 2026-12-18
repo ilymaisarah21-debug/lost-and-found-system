@@ -24,7 +24,7 @@ Laravel is accessible, powerful, and provides tools required for large, robust a
 ## Setup (XAMPP/Laragon + MySQL)
 
 1. Start Apache and MySQL
-2. Create a MySQL database named 'lost-and-found'
+2. Create a MySQL database named 'lost_and_found'
 3. Copy '.env.example' to '.env'
 4. Run:
    composer install
